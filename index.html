@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hatice Bozdere — Yazılım mühendisliği öğrencisi. Python, Java ve bilgisayarlı görü projeleri.">
+<title>Hatice Bozdere — Portfolyo</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+<script src="vendor/three.min.js" defer></script>
+<script src="assets/portrait-data.js" defer></script>
+<script src="scene.js" defer></script>
+</head>
+<body>
+<header class="header wrap">
+  <a class="brand" href="#home" aria-label="Ana sayfa"><span>Hatice Bozdere</span></a>
+  <button class="menu-toggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Ana menü">
+    <a href="#about">Hakkımda</a><a href="#projects">Projeler</a><a href="#experience">Deneyim</a><a href="#contact">İletişim</a>
+  </nav>
+  <a class="outline resume" href="assets/Hatice_Bozdere_CV.pdf" target="_blank" rel="noopener">CV ↗</a>
+</header>
+<main id="home">
+<section class="hero-3d" aria-label="Hatice Bozdere portresi">
+  <div class="stage">
+    <canvas id="character-canvas" role="img" aria-label="Monster bilgisayarının başındaki Hatice karakteri"></canvas>
+    <p class="scene-fallback" hidden>3D sahneyi görmek için WebGL destekleyen bir tarayıcı kullan.</p>
+    <div class="scene-hint">Kaydır ve bilgisayarı kapat ↓</div>
+  </div>
+</section>
+<section class="hero-intro wrap">
+  <span class="availability"><i></i> Staj fırsatlarına açık</span>
+  <p class="intro">Merhaba, ben</p>
+  <h1>Hatice Bozdere</h1>
+  <p class="role">Yazılım Mühendisliği Öğrencisi</p>
+  <p class="lead">Kod yazmayı, yeni teknolojileri keşfetmeyi ve fikirleri çalışan projelere dönüştürmeyi seviyorum.</p>
+  <div class="hero-actions"><a class="button" href="#projects">Projelerimi keşfet <span>↗</span></a><a class="text-link" href="https://github.com/haticebozdere" target="_blank" rel="noopener">GitHub ↗</a></div>
+</section>
+<div class="wrap strip"><span>Muğla, Türkiye</span><a href="#about">Aşağı kaydır ↓</a><span>Python <b>·</b> Java <b>·</b> Computer Vision</span></div>
+<section id="about" class="section wrap">
+  <div class="section-label"><span>01</span> Hakkımda</div>
+  <div class="about-layout"><h2>Merakla öğreniyor,<br> <em>kodla üretiyorum.</em></h2><div><p>Muğla Sıtkı Koçman Üniversitesi'nde %100 İngilizce Yazılım Mühendisliği eğitimi alıyorum. Python ve Java ile uygulamalar geliştiriyor, nesne yönelimli programlama, algoritmalar ve veri yapıları üzerine kendimi geliştiriyorum.</p><p>Yapay zekâ, veri bilimi ve siber güvenlik alanlarına ilgi duyuyorum. Öğrendiklerimi gerçek projelerde uygulamak ve ekiplerle birlikte üretmek benim için önemli.</p></div></div>
+  <div class="skills">
+    <div><h3>Programlama</h3><div class="tags"><span>Python</span><span>Java</span><span>C · Başlangıç</span></div></div>
+    <div><h3>Kütüphaneler & Kavramlar</h3><div class="tags"><span>OpenCV</span><span>MediaPipe</span><span>OOP</span><span>Algoritmalar</span><span>Veri Yapıları</span></div></div>
+    <div><h3>Araçlar</h3><div class="tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>PyCharm</span><span>CLion</span><span>Blender · Başlangıç</span></div></div>
+  </div>
+</section>
+<section id="projects" class="section wrap">
+  <div class="section-label"><span>02</span> Seçili projeler</div>
+  <h2>Üzerinde çalıştığım <em>fikirler.</em></h2>
+  <div class="projects">
+    <article class="project"><div class="project-visual red"><div class="flower" aria-hidden="true">✳</div><span class="code">cv2 · mediapipe</span></div><div class="project-content"><div class="project-top"><h3>Spider Lily Vision</h3><a href="https://github.com/haticebozdere/Spider-Lily-Vision" aria-label="Spider Lily Vision GitHub" target="_blank" rel="noopener">↗</a></div><p>El işaret noktalarını gerçek zamanlı izleyen ve kırmızı örümcek zambağı efektleri oluşturan bilgisayarlı görü uygulaması.</p><div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe</span></div></div></article>
+    <article class="project"><div class="project-visual blue"><div class="terminal" aria-hidden="true"><span>› Student Management</span><span>+ Add student</span><span>⌕ Search by ID</span><span>✓ Record saved</span></div><span class="code">java · oop</span></div><div class="project-content"><div class="project-top"><h3>Student Information System</h3><a href="https://github.com/haticebozdere/Student-Information-System-Project" aria-label="Student Information System GitHub" target="_blank" rel="noopener">↗</a></div><p>Öğrenci kayıtlarını ekleme, güncelleme, silme, kimlik ile arama ve doğrulama işlemlerini içeren Java uygulaması.</p><div class="tags"><span>Java</span><span>ArrayList</span><span>Regex</span></div></div></article>
+    <article class="project"><div class="project-visual violet"><div class="book-icon" aria-hidden="true">▥ ▤ ▥</div><span class="code">java · file i/o</span></div><div class="project-content"><div class="project-top"><h3>Library Management System</h3><a href="https://github.com/haticebozdere/Library-Management-System" target="_blank" rel="noopener" aria-label="Library Management System GitHub">↗</a></div><p>Yönetici ve kullanıcı rolleri, kitap arama, ödünç alma, iade ve dosya tabanlı veri saklama özellikleri.</p><div class="tags"><span>Java</span><span>File I/O</span><span>Geliştirme aşamasında</span></div></div></article>
+    <article class="project"><div class="project-visual green"><div class="campus" aria-hidden="true"><i></i><i></i><i></i><i></i></div><span class="code">team project</span></div><div class="project-content"><div class="project-top"><h3>Vibe Campus App</h3><a href="https://github.com/haticebozdere/vibe-campus-app" target="_blank" rel="noopener" aria-label="Vibe Campus App GitHub">↗</a></div><p>Kampüs haberleri, etkinlikler ve kayıp eşya için sınıf arkadaşlarımla geliştirdiğimiz kimlik doğrulamalı mobil uygulama projesi.</p><div class="tags"><span>Takım projesi</span><span>Geliştirme aşamasında</span></div></div></article>
+  </div>
+  <a class="text-link all-projects" href="https://github.com/haticebozdere" target="_blank" rel="noopener">GitHub'da diğer projeler ↗</a>
+</section>
+<section id="experience" class="section wrap">
+  <div class="section-label"><span>03</span> Eğitim & deneyim</div><h2>Öğrenmeye <em>devam.</em></h2>
+  <div class="timeline">
+    <article><time>2024 – Günümüz</time><div><h3>Muğla Sıtkı Koçman Üniversitesi</h3><p>Yazılım Mühendisliği · %100 İngilizce</p></div></article>
+    <article><time>Ekim 2026 – Günümüz</time><div><h3>Data Science Society</h3><p>Başkan Yardımcısı</p></div></article>
+    <article><time>Lise</time><div><h3>Mehmet Gümüşer Anadolu Lisesi</h3><p>Lise diploması</p></div></article>
+    <article><time>Profesyonel gelişim</time><div><h3>DevFest Antalya</h3><p>Katılım sertifikası · Yazılım teknolojileri, yapay zekâ, influencer marketing ve girişimcilik</p></div></article>
+    <article><time>Devam ediyor</time><div><h3>Siber Vatan</h3><p>Çevrimiçi siber güvenlik eğitimi</p></div></article>
+  </div>
+  <div class="languages"><h3>Diller</h3><p>Türkçe · Ana dil &nbsp; / &nbsp; İngilizce · Profesyonel &nbsp; / &nbsp; Osmanlı Türkçesi · Profesyonel</p></div>
+</section>
+<section id="contact" class="contact wrap">
+  <div class="section-label"><span>04</span> İletişim</div><h2>Birlikte bir şeyler<br><em>üretelim.</em></h2>
+  <p>Staj, proje ve iş birliği fırsatları için bana ulaşabilirsin.</p>
+  <a class="email" href="mailto:haticebozdere117@gmail.com">haticebozdere117@gmail.com ↗</a>
+  <div class="socials"><a href="https://github.com/haticebozdere" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/hatice-bozdere-58a759332/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="assets/Hatice_Bozdere_CV.pdf" target="_blank" rel="noopener">CV'yi görüntüle ↗</a></div>
+</section>
+</main>
+<footer class="wrap footer"><span>© <span id="year">2026</span> Hatice Bozdere</span><a href="#home">Yukarı ↑</a></footer>
+</body>
+</html>
+
+
+
